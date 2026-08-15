@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("ecommerce_sales.csv")
+df = pd.read_csv("ecommerce_sales(1).csv")
 
 print("First 5 rows:")
 print(df.head())
